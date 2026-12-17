@@ -9,8 +9,8 @@ Plain HTML and CSS — no Jekyll, no build step. Edit a file, commit, and the si
 
 | File | What it holds |
 |---|---|
-| `index.html` | About page: bio, job-market note, research interests, education, contact |
-| `research.html` | Job market paper, work in progress, publications, reports, presentations |
+| `index.html` | About page: bio, job-market note, research interests, education, visiting positions, contact |
+| `research.html` | Job market paper, working papers, publications, reports, conference presentations |
 | `teaching.html` | Teaching experience grouped by institution |
 | `bio.html` | Short personal biography |
 | `assets/css/style.css` | All styling. Colours and fonts are variables at the top (`:root`) |
@@ -26,10 +26,10 @@ The header, sidebar and footer are repeated in the four HTML pages. If you chang
 Search the code for `TODO` — every placeholder is marked, and shows on the page with a yellow highlight
 until it is replaced.
 
-1. **CV** – upload the public version as `files/CV_Jimenez_Amaya.pdf`.
-2. **Job market paper** – title, abstract, keywords, and the PDF (e.g. `files/Jimenez_JMP.pdf`; point the
+1. **Job market paper** – title, abstract, keywords, and the PDF (e.g. `files/Jimenez_JMP.pdf`; point the
    "Latest version" button to it).
-3. Work in progress entries and the expected PhD completion year (About → Education).
+
+To update the CV, replace `files/CV_Jimenez_Amaya.pdf` (keep the file name so the links keep working).
 
 To change the photo, replace `assets/img/profile.jpg` (portrait, 4:5, e.g. 640 × 800 px).
 
