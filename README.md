@@ -10,7 +10,7 @@ Plain HTML and CSS — no Jekyll, no build step. Edit a file, commit, and the si
 | File | What it holds |
 |---|---|
 | `index.html` | About page: bio, job-market note, research interests, education, visiting positions, contact |
-| `research.html` | Job market paper, working papers, publications, reports, conference presentations |
+| `research.html` | Job market paper, working papers, publications, reports, selected presentations |
 | `teaching.html` | Teaching experience grouped by institution |
 | `bio.html` | Short personal biography |
 | `assets/css/style.css` | All styling. Colours and fonts are variables at the top (`:root`) |
